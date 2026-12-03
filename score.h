@@ -8,5 +8,6 @@ void print_all(const float s[], int n);
 float average(const float s[], int n);
 float max_score(const float s[], int n);
 float min_score(const float s[], int n);
+float pass_rate(const float s[], int n);
 
 #endif

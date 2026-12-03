@@ -34,3 +34,10 @@ float min_score(const float s[], int n) {
         if (s[i] < m) m = s[i];
     return m;
 }
+
+float pass_rate(const float s[], int n) {
+    int pass = 0;
+    for (int i = 0; i < n; i++)
+        if (s[i] >= 60.0f) pass++;
+    return n > 0 ? 100.0f * pass / n : 0;
+}
