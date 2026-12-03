@@ -13,3 +13,10 @@ void print_all(const float s[], int n) {
     for (int i = 0; i < n; i++)
         printf("%4d   %6.1f\n", i + 1, s[i]);
 }
+
+float average(const float s[], int n) {
+    float sum = 0;
+    for (int i = 0; i < n; i++)
+        sum += s[i];
+    return n > 0 ? sum / n : 0;
+}

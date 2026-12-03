@@ -12,5 +12,6 @@ int main(void) {
     }
     input_scores(scores, n);
     print_all(scores, n);
+    printf("平均分: %.1f\n", average(scores, n));
     return 0;
 }
