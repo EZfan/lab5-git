@@ -13,5 +13,7 @@ int main(void) {
     input_scores(scores, n);
     print_all(scores, n);
     printf("平均分: %.1f\n", average(scores, n));
+    printf("最高分: %.1f\n", max_score(scores, n));
+    printf("最低分: %.1f\n", min_score(scores, n));
     return 0;
 }

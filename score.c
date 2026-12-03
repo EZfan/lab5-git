@@ -20,3 +20,17 @@ float average(const float s[], int n) {
         sum += s[i];
     return n > 0 ? sum / n : 0;
 }
+
+float max_score(const float s[], int n) {
+    float m = s[0];
+    for (int i = 1; i < n; i++)
+        if (s[i] > m) m = s[i];
+    return m;
+}
+
+float min_score(const float s[], int n) {
+    float m = s[0];
+    for (int i = 1; i < n; i++)
+        if (s[i] < m) m = s[i];
+    return m;
+}
